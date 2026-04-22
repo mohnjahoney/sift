@@ -1,4 +1,5 @@
-@docs/codex_instructions.md
+Include basic instructions from
+@CODEX_INSTRUCTIONS.md
 
 Follow these project instructions.
 
